@@ -1,0 +1,20 @@
+{
+ "ifeval_qwen8-ax7-qwen8-qwen8": {
+  "calls": 289,
+  "values": 807,
+  "nonbool_values": 0,
+  "calls_with_nonbool": 0,
+  "string_false_like": 0,
+  "verdict_compared": 632,
+  "verdict_same": 627
+ },
+ "koalpaca": {
+  "calls": 331,
+  "values": 777,
+  "nonbool_values": 0,
+  "calls_with_nonbool": 0,
+  "string_false_like": 0,
+  "verdict_compared": 401,
+  "verdict_same": 400
+ }
+}

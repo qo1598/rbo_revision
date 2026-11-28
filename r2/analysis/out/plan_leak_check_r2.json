@@ -1,0 +1,38 @@
+{
+ "tydi": {
+  "no_gold_in_plan": {
+   "n": 983,
+   "draft_em": 564.0,
+   "single_em": 533.0,
+   "draft_acc": 0.5737538148524923,
+   "single_acc": 0.5422177009155646,
+   "draft_minus_single_pt": 3.153611393692768
+  },
+  "gold_in_plan": {
+   "n": 14,
+   "draft_em": 7.0,
+   "single_em": 7.0,
+   "draft_acc": 0.5,
+   "single_acc": 0.5,
+   "draft_minus_single_pt": 0.0
+  }
+ },
+ "kqtrain": {
+  "no_gold_in_plan": {
+   "n": 997,
+   "draft_em": 719.0,
+   "single_em": 668.0,
+   "draft_acc": 0.7211634904714143,
+   "single_acc": 0.6700100300902708,
+   "draft_minus_single_pt": 5.115346038114343
+  },
+  "gold_in_plan": {
+   "n": 3,
+   "draft_em": 2.0,
+   "single_em": 1.0,
+   "draft_acc": 0.6666666666666666,
+   "single_acc": 0.3333333333333333,
+   "draft_minus_single_pt": 33.33333333333333
+  }
+ }
+}

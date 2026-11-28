@@ -1,0 +1,20 @@
+{
+ "ifeval_v21_main": {
+  "n": 292,
+  "items_with_round1": 81,
+  "gated_after_round1": 0.821917808219178,
+  "accept_round1_always": 0.821917808219178,
+  "gated_only": 4,
+  "nogate_only": 4,
+  "p": 1.0
+ },
+ "korquad_v21_main": {
+  "n": 900,
+  "items_with_round1": 86,
+  "gated_after_round1": 0.77,
+  "accept_round1_always": 0.7633333333333333,
+  "gated_only": 8,
+  "nogate_only": 2,
+  "p": 0.109375
+ }
+}

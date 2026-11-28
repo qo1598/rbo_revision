@@ -12,6 +12,7 @@ Code, frozen protocols, model outputs and judgments for the revised manuscript (
 | `code/human_eval/` | Human-evaluation packet builder (3- and 9-rater designs), intake check and analysis. |
 | `code/manuscript/` | Resource accounting, prompt-token reconstruction and figure scripts. |
 | `protocols/` | Confirmatory protocols, amendments, lock files (SHA-256 of code and data at freeze time), splits and result summaries. |
+| `r2/` | Second revision: registered protocol (https://osf.io/8ktf7), amendment and deviations, TyDi QA and KorQuAD-train item lists, the typed-parser pipeline, all pinned runs with checker replies, judge ledgers, analysis scripts and outputs. See `r2/README_R2.md`. |
 | `data/` | KorQuAD bank as IDs only; KoAlpaca350 items with the initial-study outputs. IFEval-Ko (Apache-2.0) and the HRM8K GSM8K subset (MIT) are under `code/rbo_v2/data/`, where the lock files expect them. |
 | `outputs/` | Every confirmatory model output with per-call traces (role, model, tokens, seconds). |
 | `judgments/` | KoAlpaca350 LLM-panel judgments: per-judge labels for both presentation orders and the panel label (derived labels; raw judge responses are not included). |

@@ -1,0 +1,27 @@
+{
+ "korquad_v21_main_manuscript_bank": {
+  "n": 900,
+  "draft_acc": 0.7455555555555555,
+  "full_acc": 0.7722222222222223,
+  "selective_acc": 0.7611111111111111,
+  "items_skipped": 845,
+  "skipped_and_full_differs": 10,
+  "tokens_full": 1148.7066666666667,
+  "tokens_selective": 534.1455555555556,
+  "token_ratio": 0.464997349676351,
+  "calls_missing_prompt_tokens": 0
+ },
+ "tydi_e2b_tool_heldout": {
+  "n": 997,
+  "draft_acc": 0.5727181544633901,
+  "full_acc": 0.5827482447342026,
+  "selective_acc": 0.5827482447342026,
+  "items_skipped": 857,
+  "skipped_and_full_differs": 8,
+  "tokens_full": 862.0912738214644,
+  "tokens_selective": 436.4393179538616,
+  "token_ratio": 0.5062565081064101,
+  "calls_missing_prompt_tokens": 0,
+  "source_sha256": "dd1f08073737b9e8113a623cb3e3ab54c00081471f79c59da2d0abe762319a9d"
+ }
+}

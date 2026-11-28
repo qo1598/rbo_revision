@@ -1,0 +1,21 @@
+{
+ "korquad_v21_main": {
+  "n": 900,
+  "draft_acc": 0.7455555555555555,
+  "full_acc": 0.7722222222222223,
+  "selective_acc": 0.7611111111111111,
+  "items_skipped": 845,
+  "tokens_full": 1148.7066666666667,
+  "tokens_selective": 534.1455555555556,
+  "calls_missing_prompt_tokens": 0
+ },
+ "ifeval_v21_main": {
+  "n": 292,
+  "draft_acc": 0.7568493150684932,
+  "full_acc": 0.821917808219178,
+  "selective_acc": 0.8253424657534246,
+  "items_skipped": 102,
+  "tokens_full": 2337.0,
+  "tokens_selective": 2112.763698630137
+ }
+}

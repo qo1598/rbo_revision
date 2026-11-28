@@ -1,0 +1,4 @@
+OSF registration: https://osf.io/8ktf7
+Submitted (registration pending contributor approval; content fixed at submission): reported by the user, recorded 2026-11-27 08:41:28 +0900
+Registered package: osf_package_v2.zip sha256 04403c94b3c28c4b3f2979a7722b1276683253f18dd9aa7d45343f9b8fc665bc
+Registered Phase C block (R2_QUEUE.txt): d06d3648552485f2a256c2924a4a2e6c7986560b18cfeacac0f85270514c6fb6

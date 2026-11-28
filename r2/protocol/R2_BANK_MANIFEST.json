@@ -1,0 +1,100 @@
+{
+ "created": "2026-11-26",
+ "script": "experiments/r2/build_r2_banks.py",
+ "model_outputs_seen": false,
+ "tydi": {
+  "korean_rows_with_answer": 1901,
+  "families": 1060,
+  "excluded_korquad_bank_titles": 2,
+  "excluded_klue_titles": 41,
+  "excluded_context_overlap_with_korquad_bank": 3,
+  "eligible": 1014,
+  "smoke": 17,
+  "n": 997,
+  "bank_sha256": "5aa15353c6e0441ea22e32c5b51874f39ba54afca89ffc7b763a4edf045223ea",
+  "smoke_sha256": "c0e0c5d9a078c3f15a49ce0bfea802a2dcb098697bc97154df2971dbdf0b8037",
+  "salt": "rbo-r2-tydi-2026-11-26",
+  "excluded_titles": {
+   "korquad_bank": [
+    "과학",
+    "김영삼"
+   ],
+   "klue": [
+    "YG 엔터테인먼트",
+    "가와바타 야스나리",
+    "갈릴레오 갈릴레이",
+    "고대 로마",
+    "고려 태조",
+    "고조선",
+    "교황 우르바노 5세",
+    "그리스-페르시아 전쟁",
+    "나치 독일",
+    "네모토 리쿠오",
+    "대한제국 고종",
+    "루트비히 판 베토벤",
+    "마호라바",
+    "모빌슈트",
+    "미국의 대외 관계",
+    "미국의 헌법",
+    "박칼린",
+    "반사회성 인격장애",
+    "베네치아 공화국",
+    "베트남의 역사",
+    "불가리아 제1제국",
+    "빌 클린턴",
+    "상대성이론",
+    "슈파이어 대성당",
+    "쓰시마섬",
+    "아이오와주",
+    "애플",
+    "에르난 코르테스",
+    "영남 지방",
+    "영상물 등급 제도",
+    "요제프 하이든",
+    "인천 상륙 작전",
+    "제1차 세계 대전",
+    "조선 단종",
+    "중세",
+    "진나라",
+    "탄소",
+    "티타노케라톱스",
+    "폰토스 왕국",
+    "플라잉 타이거스",
+    "화가자리 베타"
+   ]
+  }
+ },
+ "korquad_train": {
+  "eligible_rows": 54550,
+  "eligible_families": 1354,
+  "n": 1000,
+  "excluded_rows_context_match": 20,
+  "excluded_rows_tydi_title": 5754,
+  "skipped_families_within_bank_overlap": 1,
+  "bank_sha256": "62e2f3ecccbd6267b94cab401405b84111dce53fd5a9a6884e27806cfc5777be",
+  "salt": "rbo-r2-korquad-train-2026-11-26"
+ },
+ "staged": {
+  "tydi": {
+   "bank.jsonl": "5aa15353c6e0441ea22e32c5b51874f39ba54afca89ffc7b763a4edf045223ea",
+   "SPLIT_KORQUAD.json": "6e70e89380c1f3322a97c0910b376fbbd9b26439510e38beefe80ab3c46accf3"
+  },
+  "tydi_smoke": {
+   "bank.jsonl": "c0e0c5d9a078c3f15a49ce0bfea802a2dcb098697bc97154df2971dbdf0b8037",
+   "SPLIT_KORQUAD.json": "add36b201fcadc24b2195edf9d8b165e9f0ca34e8f21461aafa521f4f325fe63"
+  },
+  "korquad_train": {
+   "bank.jsonl": "62e2f3ecccbd6267b94cab401405b84111dce53fd5a9a6884e27806cfc5777be",
+   "SPLIT_KORQUAD.json": "92fa2de23ef9cfafe932338ce517ac3ba9f5b2985adf392b5ef81f6ad6cb1e75"
+  }
+ },
+ "overlap_audit": {
+  "tydi_within": 0,
+  "korquad_train_within": 0,
+  "smoke_within": 0,
+  "tydi_main_vs_smoke": 0,
+  "korquad_train_vs_tydi": 0,
+  "tydi_vs_korquad_bank": 0,
+  "korquad_train_vs_korquad_bank": 0
+ }
+}

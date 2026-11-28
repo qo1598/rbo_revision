@@ -1,0 +1,84 @@
+{
+ "calibration_sha256": "251fc308eb0a8d52fdf7b165865471264968f59d2d014bf6a7830e138bde444e",
+ "tydi_v21_vs_sc_kstar": {
+  "n": 997,
+  "acc_a": 0.5827482447342026,
+  "acc_a_ci": [
+   0.5514313622907632,
+   0.6135750475628602
+  ],
+  "acc_b": 0.5396188565697091,
+  "acc_b_ci": [
+   0.5081001582161679,
+   0.5709029630104467
+  ],
+  "a_only": 62,
+  "b_only": 19,
+  "diff": 0.04312938816449348,
+  "p": 1.7730682926908962e-06,
+  "diff_ci_bootstrap": [
+   0.026078234704112337,
+   0.06118355065195587
+  ],
+  "k_star": 4,
+  "realised_ratio": 1.022006852781543,
+  "budget_label": "at matched logged-token budget",
+  "missing_token_fields": 0,
+  "p_holm": 1.7730682926908962e-06,
+  "outcome": "favourable rejection"
+ },
+ "secondary": {
+  "ifeval_v21_vs_bon_nstar": {
+   "n": 292,
+   "acc_a": 0.821917808219178,
+   "acc_a_ci": [
+    0.7731185004405772,
+    0.8640463302342404
+   ],
+   "acc_b": 0.7705479452054794,
+   "acc_b_ci": [
+    0.7179881881530015,
+    0.817525013339525
+   ],
+   "a_only": 22,
+   "b_only": 7,
+   "diff": 0.05136986301369863,
+   "p": 0.008130058646202087,
+   "diff_ci_bootstrap": [
+    0.017123287671232876,
+    0.08904109589041095
+   ],
+   "n_star": 5,
+   "realised_ratio": 1.1104712164641473,
+   "budget_label": "at matched logged-token budget",
+   "p_holm": 0.008130058646202087,
+   "outcome": "favourable rejection"
+  },
+  "korquad_v21_vs_sc_kstar": {
+   "n": 900,
+   "acc_a": 0.7722222222222223,
+   "acc_a_ci": [
+    0.7433994948241931,
+    0.7992503956187458
+   ],
+   "acc_b": 0.7055555555555556,
+   "acc_b_ci": [
+    0.6745833840550411,
+    0.7351754225049892
+   ],
+   "a_only": 87,
+   "b_only": 27,
+   "diff": 0.06666666666666667,
+   "p": 1.5261651463770288e-08,
+   "diff_ci_bootstrap": [
+    0.044444444444444446,
+    0.09
+   ],
+   "k_star": 4,
+   "realised_ratio": 1.1060700149733613,
+   "budget_label": "at matched logged-token budget",
+   "p_holm": 3.0523302927540575e-08,
+   "outcome": "favourable rejection"
+  }
+ }
+}

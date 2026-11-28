@@ -1,0 +1,145 @@
+{
+ "judge": "gpt41",
+ "judge_selection": "no gpt41 halt recorded",
+ "b_vs_c": {
+  "items": 336,
+  "seed_pairs": {
+   "resolved": 619,
+   "tie": 72,
+   "identical": 126,
+   "unresolved": 191,
+   "missing_output": 0,
+   "unattempted": 0,
+   "unresolved_attempts_exhausted": 9
+  },
+  "test": {
+   "positive": 48,
+   "negative": 221,
+   "zero": 67,
+   "p": 1.0573674125669737e-27,
+   "positive_share_ci": [
+    0.13459516903037957,
+    0.22952602902150646
+   ]
+  },
+  "bound_unresolved_to_second": {
+   "positive": 31,
+   "negative": 271,
+   "zero": 34,
+   "p": 5.188504268365438e-49,
+   "positive_share_ci": [
+    0.07081685554905046,
+    0.14253183102089365
+   ]
+  },
+  "bound_unresolved_to_first": {
+   "positive": 104,
+   "negative": 182,
+   "zero": 50,
+   "p": 4.649907034736537e-06,
+   "positive_share_ci": [
+    0.30780915985112595,
+    0.42232171585156314
+   ]
+  },
+  "stratum_score0_newly_routed_by_d": {
+   "items": 216,
+   "test": {
+    "positive": 27,
+    "negative": 144,
+    "zero": 45,
+    "p": 1.6822908392530794e-20,
+    "positive_share_ci": [
+     0.10670609977578711,
+     0.22135190771082178
+    ]
+   }
+  }
+ },
+ "d_vs_a": {
+  "items": 336,
+  "seed_pairs": {
+   "resolved": 139,
+   "tie": 11,
+   "identical": 142,
+   "unresolved": 44,
+   "missing_output": 0,
+   "unattempted": 0,
+   "unresolved_attempts_exhausted": 2
+  },
+  "test": {
+   "positive": 35,
+   "negative": 104,
+   "zero": 197,
+   "p": 3.855365081519384e-09,
+   "positive_share_ci": [
+    0.18207694836519484,
+    0.3324032639411376
+   ]
+  },
+  "bound_unresolved_to_second": {
+   "positive": 35,
+   "negative": 148,
+   "zero": 153,
+   "p": 9.744445885419261e-18,
+   "positive_share_ci": [
+    0.1369810923262286,
+    0.2558184759387318
+   ]
+  },
+  "bound_unresolved_to_first": {
+   "positive": 79,
+   "negative": 104,
+   "zero": 153,
+   "p": 0.07575398776330053,
+   "positive_share_ci": [
+    0.35883390962573136,
+    0.5068033791793453
+   ]
+  },
+  "p_holm": 3.855365081519384e-09
+ },
+ "b_vs_a": {
+  "items": 336,
+  "seed_pairs": {
+   "resolved": 210,
+   "tie": 14,
+   "identical": 41,
+   "unresolved": 71,
+   "missing_output": 0,
+   "unattempted": 0,
+   "unresolved_attempts_exhausted": 1
+  },
+  "test": {
+   "positive": 50,
+   "negative": 160,
+   "zero": 126,
+   "p": 1.2944337425691207e-14,
+   "positive_share_ci": [
+    0.18218187335260627,
+    0.3015611205105639
+   ]
+  },
+  "bound_unresolved_to_second": {
+   "positive": 50,
+   "negative": 231,
+   "zero": 55,
+   "p": 5.663288823304826e-29,
+   "positive_share_ci": [
+    0.13504668743333442,
+    0.2277652847136652
+   ]
+  },
+  "bound_unresolved_to_first": {
+   "positive": 121,
+   "negative": 160,
+   "zero": 55,
+   "p": 0.023226470695422118,
+   "positive_share_ci": [
+    0.37193445697588406,
+    0.49075463001965314
+   ]
+  },
+  "p_holm": 2.5888674851382413e-14
+ }
+}

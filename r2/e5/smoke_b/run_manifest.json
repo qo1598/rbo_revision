@@ -1,0 +1,22 @@
+{
+  "arm": "b",
+  "executor_sha256": "5583a05b1cc03818f4fa7a53cfcba3726a2419730a086ee2a81d1cca962a6219",
+  "items": "smoke",
+  "items_sha256": "9035219c04b6146c24fc375df23d3641feaf7cfdca3a3cc36a88fc307b10269f",
+  "models": {
+    "A.X-4.0-Light-Q5_K_M.gguf": "2ded8b8c95de95b3fce190ea4cea5212e077c9e6a861a83821648c93034048f5",
+    "Midm-2.0-Mini-Instruct-Q5_K_M": "894a75d8ab9c2a2203ff49f1876b4cf20642d460671057613098890b48cfd651",
+    "hyperclova-3b-Q4_K_M": "b89b4f3130bb6c2c578537227736bc844fbd64cbe33ba1f11e9abe6bb29ab504"
+  },
+  "n_complex": 1,
+  "n_items": 1,
+  "pilot_module_sha256": "a527091ad816a4caeb164d7c9ee1b62048b4b43848c7f5afc22f4e208b689682",
+  "policy_sha256": "bdd451b0766f78430282453a6e6598f7e93c38d1c02a5d715302925294f9a083",
+  "schema_version": "rbo-r2-e5-run-manifest-v1",
+  "seeds": [
+    1701,
+    1702,
+    1703
+  ],
+  "wrapper_sha256": "b81e073e639912ecdc0b3f069487a3846468a0bbb30dd8833797ffe4cdf63c54"
+}

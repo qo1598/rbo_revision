@@ -1,0 +1,25 @@
+{
+ "n": 292,
+ "acc_a": 0.75,
+ "acc_a_ci": [
+  0.6962314684727756,
+  0.7986162431098901
+ ],
+ "acc_b": 0.8013698630136986,
+ "acc_b_ci": [
+  0.7509285495149086,
+  0.8455781506446683
+ ],
+ "a_only": 1,
+ "b_only": 16,
+ "diff": -0.05136986301369863,
+ "p": 0.000274658203125,
+ "diff_ci_bootstrap": [
+  -0.07876712328767123,
+  -0.023972602739726026
+ ],
+ "accepted_revisions_gated": 10,
+ "accepted_revisions_gate_off": 139,
+ "gate_off_rounds_the_gate_would_have_rejected": 128,
+ "claim": "gate benefit in this configuration"
+}

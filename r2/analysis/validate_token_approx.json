@@ -1,0 +1,26 @@
+{
+ "self_refine_critic": {
+  "calls": 326,
+  "sum_logged": 115932,
+  "sum_approx": 114833,
+  "total_rel_error": -0.009479694993616948,
+  "median_abs_rel_error": 0.004519779782029151,
+  "p90_abs_rel_error": 0.021551724137931036
+ },
+ "self_refine_reviser": {
+  "calls": 61,
+  "sum_logged": 38547,
+  "sum_approx": 38413,
+  "total_rel_error": -0.0034762757153604692,
+  "median_abs_rel_error": 0.0,
+  "p90_abs_rel_error": 0.009230769230769232
+ },
+ "qwen_checker_with_ax_draft_scaled_1.67": {
+  "calls": 289,
+  "sum_logged": 160623,
+  "sum_approx": 180093.8199999999,
+  "total_rel_error": 0.12122062220229911,
+  "median_abs_rel_error": 0.05025662251655632,
+  "p90_abs_rel_error": 0.3339127764127762
+ }
+}

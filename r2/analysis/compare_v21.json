@@ -1,0 +1,46 @@
+{
+ "ifeval v2.1 main": {
+  "n": 292,
+  "identical_outputs": 50,
+  "identity_rate": 0.1712,
+  "locked_acc": 0.8219,
+  "rerun_acc": 0.8219,
+  "rerun_wins": 2,
+  "rerun_losses": 2,
+  "mcnemar_p": 1.0,
+  "parser_events": {
+   "draft_unknown_items": 7,
+   "draft_any_unknown": 5,
+   "draft_unknown_with_known_fail": 2,
+   "stop_checker_incomplete": 4,
+   "recheck_unknown_rejects": 2
+  }
+ },
+ "ifeval v2 repro main": {
+  "n": 292,
+  "identical_outputs": 51,
+  "identity_rate": 0.1747,
+  "locked_acc": 0.8219,
+  "rerun_acc": 0.8219,
+  "rerun_wins": 2,
+  "rerun_losses": 2,
+  "mcnemar_p": 1.0
+ },
+ "korquad v2.1 main": {
+  "n": 900,
+  "identical_outputs": 872,
+  "identity_rate": 0.9689,
+  "locked_acc": 0.7622,
+  "rerun_acc": 0.7722,
+  "rerun_wins": 13,
+  "rerun_losses": 4,
+  "mcnemar_p": 0.049,
+  "parser_events": {
+   "draft_unknown_items": 1,
+   "draft_any_unknown": 1,
+   "draft_unknown_with_known_fail": 0,
+   "stop_checker_incomplete": 0,
+   "recheck_unknown_rejects": 0
+  }
+ }
+}

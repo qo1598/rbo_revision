@@ -1,0 +1,187 @@
+{
+ "checking": {
+  "pairs": {
+   "identical": 339,
+   "resolved": 8,
+   "tie": 0,
+   "unresolved": 3,
+   "unattempted": 0
+  },
+  "test": {
+   "positive": 7,
+   "negative": 1,
+   "zero": 339,
+   "p": 0.0703125,
+   "positive_share_ci": [
+    0.4734903291248362,
+    0.9968402764687477
+   ]
+  },
+  "bound_to_first": {
+   "positive": 10,
+   "negative": 1,
+   "zero": 339,
+   "p": 0.01171875,
+   "positive_share_ci": [
+    0.5872200830116173,
+    0.9977010277861846
+   ]
+  },
+  "bound_to_second": {
+   "positive": 7,
+   "negative": 4,
+   "zero": 339,
+   "p": 0.548828125,
+   "positive_share_ci": [
+    0.30790471501181976,
+    0.890736556181063
+   ]
+  },
+  "p_holm": 0.140625,
+  "mean_chars": {
+   "first": 652.4342857142857,
+   "second": 662.9628571428572
+  }
+ },
+ "planning": {
+  "pairs": {
+   "identical": 24,
+   "resolved": 197,
+   "tie": 44,
+   "unresolved": 85,
+   "unattempted": 0
+  },
+  "test": {
+   "positive": 63,
+   "negative": 134,
+   "zero": 68,
+   "p": 4.6525028883026926e-07,
+   "positive_share_ci": [
+    0.25529493815089727,
+    0.38982033786061465
+   ]
+  },
+  "bound_to_first": {
+   "positive": 148,
+   "negative": 134,
+   "zero": 68,
+   "p": 0.43890364792580416,
+   "positive_share_ci": [
+    0.4647682593711109,
+    0.5843501154847411
+   ]
+  },
+  "bound_to_second": {
+   "positive": 63,
+   "negative": 219,
+   "zero": 68,
+   "p": 2.3215312105769393e-21,
+   "positive_share_ci": [
+    0.1761517578959396,
+    0.2765724772729848
+   ]
+  },
+  "mean_chars": {
+   "first": 462.80857142857144,
+   "second": 662.9628571428572
+  }
+ },
+ "overall": {
+  "pairs": {
+   "identical": 24,
+   "resolved": 199,
+   "tie": 46,
+   "unresolved": 81,
+   "unattempted": 0
+  },
+  "test": {
+   "positive": 65,
+   "negative": 134,
+   "zero": 70,
+   "p": 1.1313738604611916e-06,
+   "positive_share_ci": [
+    0.26199163335556547,
+    0.39653103503266596
+   ]
+  },
+  "bound_to_first": {
+   "positive": 146,
+   "negative": 134,
+   "zero": 70,
+   "p": 0.51101142704365,
+   "positive_share_ci": [
+    0.4611727515628255,
+    0.5812261489943854
+   ]
+  },
+  "bound_to_second": {
+   "positive": 65,
+   "negative": 215,
+   "zero": 70,
+   "p": 6.43250158710573e-20,
+   "positive_share_ci": [
+    0.18397412073537966,
+    0.28607861837798093
+   ]
+  },
+  "mean_chars": {
+   "first": 461.30571428571426,
+   "second": 662.9628571428572
+  }
+ },
+ "interaction": {
+  "pairs": {
+   "identical": 341,
+   "resolved": 7,
+   "tie": 1,
+   "unresolved": 1,
+   "unattempted": 0
+  },
+  "both_resolved": 346,
+  "test": {
+   "positive": 4,
+   "negative": 9,
+   "zero": 333,
+   "p": 0.266845703125,
+   "positive_share_ci": [
+    0.09092039457209655,
+    0.6142616617507053
+   ]
+  },
+  "bound_low": {
+   "positive": 4,
+   "negative": 13,
+   "zero": 333,
+   "p": 0.049041748046875,
+   "positive_share_ci": [
+    0.06810774043735389,
+    0.49899327320458015
+   ]
+  },
+  "bound_high": {
+   "positive": 7,
+   "negative": 9,
+   "zero": 334,
+   "p": 0.803619384765625,
+   "positive_share_ci": [
+    0.19753414053267251,
+    0.7012231009168225
+   ]
+  },
+  "label": "difference in pairwise preference scores (not an interaction on a common quality scale)",
+  "p_holm": 0.266845703125,
+  "mean_chars": {
+   "first": 461.30571428571426,
+   "second": 462.80857142857144
+  }
+ },
+ "drift": {
+  "jointly_resolved": 33,
+  "agreement": 1.0,
+  "agreement_ci": [
+   0.8942371899254208,
+   1.0
+  ],
+  "material_drift": false
+ }
+}

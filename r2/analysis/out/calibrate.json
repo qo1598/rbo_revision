@@ -1,0 +1,11 @@
+{
+ "tydi": {
+  "k_star": 4
+ },
+ "ifeval": {
+  "n_star": 5
+ },
+ "korquad": {
+  "k_star": 4
+ }
+}
